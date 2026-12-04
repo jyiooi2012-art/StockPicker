@@ -30,18 +30,18 @@
    "yahoo:my_momentum"
   ],
   "strikes": 0,
-  "why": "long-term score 79: insiders own a big stake, still small, so room to grow, price reasonable for its growth"
+  "why": "long-term score 79: insiders own a big stake, still small, so room to grow, low debt"
  },
  "4324.KL": {
   "added": "2026-11-13",
-  "last_best": 82.0,
+  "last_best": 83.0,
   "name": "HENGYUAN",
   "sources": [
    "yahoo:my_growth",
    "yahoo:my_momentum"
   ],
   "strikes": 0,
-  "why": "medium-term score 82: strong 12-month momentum, strong 6-month momentum, above its long-term trend"
+  "why": "medium-term score 83: strong 12-month momentum, strong 6-month momentum, profits growing fast"
  },
  "5199.KL": {
   "added": "2026-11-30",
@@ -56,14 +56,14 @@
  },
  "5292.KL": {
   "added": "2026-11-13",
-  "last_best": 77.0,
+  "last_best": 76.0,
   "name": "UWC",
   "sources": [
    "yahoo:my_growth",
    "yahoo:my_momentum"
   ],
   "strikes": 0,
-  "why": "medium-term score 77: strong 12-month momentum, sales growing fast, analysts expect profits to rise"
+  "why": "medium-term score 76: strong 12-month momentum, sales growing fast, analysts expect profits to rise"
  },
  "7103.KL": {
   "added": "2026-11-30",
@@ -85,7 +85,18 @@
    "Mentioned in Motley Fool articles"
   ],
   "strikes": 0,
-  "why": "short-term score 72: near its 52-week high, strong 3-month price rise, trading above its 50-day trend"
+  "why": "short-term score 72: near its 52-week high, strong 3-month price rise, strong recent price rise"
+ },
+ "ALAB": {
+  "added": "2026-12-04",
+  "last_best": 71.0,
+  "name": "Astera Labs, Inc.",
+  "sources": [
+   "Dataroma: recently bought by a well-known 'superinvestor' fund",
+   "yahoo:growth_technology_stocks"
+  ],
+  "strikes": 0,
+  "why": "long-term score 71: sales growing fast, low debt, strong 3-year track record"
  },
  "ANF": {
   "added": "2026-11-27",
@@ -97,15 +108,15 @@
   "strikes": 0,
   "why": "short-term score 91: rising trading volume, trading above its 50-day trend, strong 3-month price rise"
  },
- "APH": {
-  "added": "2026-12-02",
-  "last_best": 72.0,
-  "name": "Amphenol Corporation",
+ "ASX": {
+  "added": "2026-12-04",
+  "last_best": 75.0,
+  "name": "ASE Technology Holding Co., Ltd",
   "sources": [
    "yahoo:growth_technology_stocks"
   ],
   "strikes": 0,
-  "why": "short-term score 72: near its 52-week high, trading above its 50-day trend, rising trading volume"
+  "why": "medium-term score 75: strong 12-month momentum, analysts expect profits to rise, profits growing fast"
  },
  "ATAT": {
   "added": "2026-11-16",
@@ -120,57 +131,57 @@
  },
  "BBY": {
   "added": "2026-11-19",
-  "last_best": 80.0,
+  "last_best": 79.0,
   "name": "Best Buy Co., Inc.",
   "sources": [
    "yahoo:undervalued_growth_stocks",
    "yahoo:undervalued_large_caps"
   ],
   "strikes": 0,
-  "why": "short-term score 80: near its 52-week high, strong 3-month price rise, strong recent price rise"
+  "why": "short-term score 79: near its 52-week high, strong 3-month price rise, strong recent price rise"
  },
  "COHR": {
   "added": "2026-12-02",
-  "last_best": 80.0,
+  "last_best": 79.0,
   "name": "Coherent Corp.",
   "sources": [
    "OpenInsider: several insiders buying their own shares",
    "yahoo:growth_technology_stocks"
   ],
   "strikes": 0,
-  "why": "short-term score 80: momentum turning up, strong recent price rise, trading above its 50-day trend"
+  "why": "short-term score 79: momentum turning up, strong recent price rise, trading above its 50-day trend"
  },
  "CRDO": {
   "added": "2026-11-13",
-  "last_best": 80.0,
+  "last_best": 79.0,
   "name": "Credo Technology Group Holding ",
   "sources": [
    "yahoo:growth_technology_stocks"
   ],
   "strikes": 0,
-  "why": "long-term score 80: low debt, strong 3-year track record, sales growing fast"
+  "why": "long-term score 79: low debt, strong 3-year track record, sales growing fast"
  },
  "CSCO": {
   "added": "2026-12-04",
-  "last_best": 78.0,
+  "last_best": 77.0,
   "name": "Cisco Systems, Inc.",
   "sources": [
    "Dataroma: recently bought by a well-known 'superinvestor' fund",
    "Mentioned in Motley Fool articles"
   ],
   "strikes": 0,
-  "why": "short-term score 78: strong recent price rise, momentum turning up, trading above its 50-day trend"
+  "why": "short-term score 77: momentum turning up, strong recent price rise, trading above its 50-day trend"
  },
  "DIS": {
   "added": "2026-11-20",
-  "last_best": 79.0,
+  "last_best": 80.0,
   "name": "Walt Disney Company (The)",
   "sources": [
    "Dataroma: recently bought by a well-known 'superinvestor' fund",
    "Mentioned in Motley Fool articles"
   ],
   "strikes": 0,
-  "why": "short-term score 79: near its 52-week high, trading above its 50-day trend, strong recent price rise"
+  "why": "short-term score 80: near its 52-week high, trading above its 50-day trend, strong recent price rise"
  },
  "DRH": {
   "added": "2026-11-13",
@@ -184,14 +195,14 @@
  },
  "EMBC": {
   "added": "2026-11-27",
-  "last_best": 80.0,
+  "last_best": 79.0,
   "name": "Embecta Corp.",
   "sources": [
    "yahoo:aggressive_small_caps",
    "yahoo:undervalued_growth_stocks"
   ],
   "strikes": 0,
-  "why": "short-term score 80: rising trading volume, strong 3-month price rise, strong recent price rise"
+  "why": "short-term score 79: rising trading volume, strong 3-month price rise, strong recent price rise"
  },
  "EQH": {
   "added": "2026-11-13",
@@ -213,18 +224,18 @@
    "yahoo:undervalued_large_caps"
   ],
   "strikes": 0,
-  "why": "medium-term score 77: strong 12-month momentum, profits growing fast, strong 6-month momentum"
+  "why": "medium-term score 77: profits growing fast, strong 12-month momentum, strong 6-month momentum"
  },
- "HMY": {
-  "added": "2026-11-13",
-  "last_best": 70.0,
-  "name": "Harmony Gold Mining Company Lim",
+ "GNRC": {
+  "added": "2026-12-04",
+  "last_best": 78.0,
+  "name": "Generac Holdlings Inc.",
   "sources": [
-   "yahoo:hidden_growers",
-   "yahoo:undervalued_growth_stocks"
+   "Dataroma: recently bought by a well-known 'superinvestor' fund",
+   "Mentioned in Motley Fool articles"
   ],
   "strikes": 0,
-  "why": "long-term score 70: generates real cash, price reasonable for its growth, high return on shareholders' money"
+  "why": "short-term score 78: strong 3-month price rise, trading above its 50-day trend, strong recent price rise"
  },
  "HPE": {
   "added": "2026-11-13",
@@ -255,7 +266,7 @@
    "yahoo:undervalued_growth_stocks"
   ],
   "strikes": 0,
-  "why": "short-term score 89: strong 3-month price rise, trading above its 50-day trend, near its 52-week high"
+  "why": "short-term score 89: strong 3-month price rise, trading above its 50-day trend, strong recent price rise"
  },
  "LQDA": {
   "added": "2026-11-27",
@@ -302,26 +313,15 @@
   "strikes": 0,
   "why": "medium-term score 73: analysts expect profits to rise, above its long-term trend, strong 6-month momentum"
  },
- "PDD": {
-  "added": "2026-11-19",
-  "last_best": 71.0,
-  "name": "PDD Holdings Inc.",
-  "sources": [
-   "Dataroma: recently bought by a well-known 'superinvestor' fund",
-   "Mentioned in Motley Fool articles"
-  ],
-  "strikes": 0,
-  "why": "short-term score 71: rising trading volume, strong recent price rise, trading above its 50-day trend"
- },
  "PENG": {
   "added": "2026-11-13",
-  "last_best": 75.0,
+  "last_best": 74.0,
   "name": "Penguin Solutions, Inc.",
   "sources": [
    "yahoo:growth_technology_stocks"
   ],
   "strikes": 0,
-  "why": "medium-term score 75: strong 12-month momentum, profits growing fast, analyst price targets well above today's price"
+  "why": "medium-term score 74: profits growing fast, strong 12-month momentum, analyst price targets well above today's price"
  },
  "PR": {
   "added": "2026-11-13",
@@ -365,29 +365,29 @@
    "yahoo:small_cap_gainers"
   ],
   "strikes": 0,
-  "why": "medium-term score 82: sales growing fast, above its long-term trend, analyst price targets well above today's price"
+  "why": "medium-term score 82: sales growing fast, analyst price targets well above today's price, above its long-term trend"
  },
  "SG": {
   "added": "2026-12-03",
-  "last_best": 81.0,
+  "last_best": 82.0,
   "name": "Sweetgreen, Inc.",
   "sources": [
    "Mentioned in Motley Fool articles",
    "yahoo:small_cap_gainers"
   ],
   "strikes": 0,
-  "why": "short-term score 81: strong 3-month price rise, trading above its 50-day trend, strong recent price rise"
+  "why": "short-term score 82: strong 3-month price rise, trading above its 50-day trend, strong recent price rise"
  },
  "SNDK": {
   "added": "2026-11-16",
-  "last_best": 83.0,
+  "last_best": 84.0,
   "name": "Sandisk Corporation",
   "sources": [
    "Dataroma: recently bought by a well-known 'superinvestor' fund",
    "Mentioned in Motley Fool articles"
   ],
   "strikes": 0,
-  "why": "long-term score 83: strong 3-year track record, sales growing fast, high return on shareholders' money"
+  "why": "long-term score 84: strong 3-year track record, sales growing fast, high return on shareholders' money"
  },
  "TFX": {
   "added": "2026-11-13",
