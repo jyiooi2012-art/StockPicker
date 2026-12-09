@@ -74,7 +74,7 @@
    "yahoo:my_momentum"
   ],
   "strikes": 0,
-  "why": "short-term score 81: near its 52-week high, trading above its 50-day trend, rising trading volume"
+  "why": "short-term score 81: near its 52-week high, rising trading volume, strong recent price rise"
  },
  "A": {
   "added": "2026-11-25",
@@ -127,18 +127,18 @@
    "yahoo:hidden_growers"
   ],
   "strikes": 0,
-  "why": "short-term score 81: trading above its 50-day trend, rising trading volume, near its 52-week high"
+  "why": "short-term score 81: trading above its 50-day trend, rising trading volume, strong recent price rise"
  },
  "BBY": {
   "added": "2026-11-19",
-  "last_best": 71.0,
+  "last_best": 70.0,
   "name": "Best Buy Co., Inc.",
   "sources": [
    "yahoo:undervalued_growth_stocks",
    "yahoo:undervalued_large_caps"
   ],
   "strikes": 0,
-  "why": "short-term score 71: near its 52-week high, strong 3-month price rise, trading above its 50-day trend"
+  "why": "short-term score 70: near its 52-week high, strong 3-month price rise, trading above its 50-day trend"
  },
  "CRDO": {
   "added": "2026-11-13",
@@ -217,14 +217,14 @@
  },
  "GNRC": {
   "added": "2026-12-04",
-  "last_best": 69.0,
+  "last_best": 68.0,
   "name": "Generac Holdlings Inc.",
   "sources": [
    "Dataroma: recently bought by a well-known 'superinvestor' fund",
    "Mentioned in Motley Fool articles"
   ],
   "strikes": 0,
-  "why": "short-term score 69: strong recent price rise, strong 3-month price rise, trading above its 50-day trend"
+  "why": "short-term score 68: strong recent price rise, strong 3-month price rise, trading above its 50-day trend"
  },
  "HPE": {
   "added": "2026-11-13",
@@ -245,17 +245,17 @@
    "yahoo:undervalued_growth_stocks"
   ],
   "strikes": 0,
-  "why": "short-term score 87: trading above its 50-day trend, strong 3-month price rise, rising trading volume"
+  "why": "short-term score 87: trading above its 50-day trend, strong 3-month price rise, strong recent price rise"
  },
  "KSS": {
   "added": "2026-11-26",
-  "last_best": 69.0,
+  "last_best": 70.0,
   "name": "Kohl's Corporation",
   "sources": [
    "yahoo:undervalued_growth_stocks"
   ],
   "strikes": 0,
-  "why": "short-term score 69: strong 3-month price rise, rising trading volume, strong recent price rise"
+  "why": "short-term score 70: strong 3-month price rise, rising trading volume, trading above its 50-day trend"
  },
  "LQDA": {
   "added": "2026-11-27",
@@ -325,14 +325,14 @@
  },
  "PTLO": {
   "added": "2026-11-25",
-  "last_best": 66.0,
+  "last_best": 65.0,
   "name": "Portillo's Inc.",
   "sources": [
    "Dataroma: recently bought by a well-known 'superinvestor' fund",
    "yahoo:small_cap_gainers"
   ],
   "strikes": 0,
-  "why": "medium-term score 66: strong 6-month momentum, profits growing fast, above its long-term trend"
+  "why": "medium-term score 65: strong 6-month momentum, profits growing fast, above its long-term trend"
  },
  "REGN": {
   "added": "2026-12-02",
@@ -364,7 +364,7 @@
    "yahoo:small_cap_gainers"
   ],
   "strikes": 0,
-  "why": "short-term score 86: strong recent price rise, near its 52-week high, trading above its 50-day trend"
+  "why": "short-term score 86: near its 52-week high, strong recent price rise, trading above its 50-day trend"
  },
  "SG": {
   "added": "2026-12-03",
@@ -379,14 +379,14 @@
  },
  "SNDK": {
   "added": "2026-11-16",
-  "last_best": 85.0,
+  "last_best": 84.0,
   "name": "Sandisk Corporation",
   "sources": [
    "Dataroma: recently bought by a well-known 'superinvestor' fund",
    "Mentioned in Motley Fool articles"
   ],
   "strikes": 0,
-  "why": "long-term score 85: strong 3-year track record, sales growing fast, high return on shareholders' money"
+  "why": "long-term score 84: strong 3-year track record, sales growing fast, high return on shareholders' money"
  },
  "TFX": {
   "added": "2026-11-13",
@@ -412,14 +412,14 @@
  },
  "ULCC": {
   "added": "2026-11-13",
-  "last_best": 70.0,
+  "last_best": 69.0,
   "name": "Frontier Group Holdings, Inc.",
   "sources": [
    "Mentioned in Motley Fool articles",
    "yahoo:aggressive_small_caps"
   ],
   "strikes": 0,
-  "why": "short-term score 70: strong 3-month price rise, trading above its 50-day trend, near its 52-week high"
+  "why": "short-term score 69: strong 3-month price rise, trading above its 50-day trend, near its 52-week high"
  },
  "UPBD": {
   "added": "2026-11-13",
