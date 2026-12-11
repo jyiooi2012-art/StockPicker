@@ -1,14 +1,14 @@
 {
  "0099.KL": {
   "added": "2026-11-13",
-  "last_best": 74.0,
+  "last_best": 75.0,
   "name": "SCICOM",
   "sources": [
    "yahoo:my_growth",
    "yahoo:my_momentum"
   ],
   "strikes": 0,
-  "why": "long-term score 74: price reasonable for its growth, still small, so room to grow, insiders own a big stake"
+  "why": "long-term score 75: price reasonable for its growth, still small, so room to grow, insiders own a big stake"
  },
  "0339.KL": {
   "added": "2026-11-20",
@@ -34,14 +34,14 @@
  },
  "4324.KL": {
   "added": "2026-11-13",
-  "last_best": 82.0,
+  "last_best": 80.0,
   "name": "HENGYUAN",
   "sources": [
    "yahoo:my_growth",
    "yahoo:my_momentum"
   ],
   "strikes": 0,
-  "why": "medium-term score 82: strong 12-month momentum, strong 6-month momentum, analyst price targets well above today's price"
+  "why": "medium-term score 80: strong 12-month momentum, strong 6-month momentum, analyst price targets well above today's price"
  },
  "5199.KL": {
   "added": "2026-11-30",
@@ -56,25 +56,25 @@
  },
  "5292.KL": {
   "added": "2026-11-13",
-  "last_best": 77.0,
+  "last_best": 76.0,
   "name": "UWC",
   "sources": [
    "yahoo:my_growth",
    "yahoo:my_momentum"
   ],
   "strikes": 0,
-  "why": "medium-term score 77: strong 12-month momentum, sales growing fast, analysts expect profits to rise"
+  "why": "medium-term score 76: sales growing fast, strong 12-month momentum, analysts expect profits to rise"
  },
  "7103.KL": {
   "added": "2026-11-30",
-  "last_best": 86.0,
+  "last_best": 83.0,
   "name": "SPRITZER",
   "sources": [
    "yahoo:my_growth",
    "yahoo:my_momentum"
   ],
   "strikes": 0,
-  "why": "short-term score 86: near its 52-week high, rising trading volume, trading above its 50-day trend"
+  "why": "short-term score 83: near its 52-week high, rising trading volume, strong recent price rise"
  },
  "A": {
   "added": "2026-11-25",
@@ -100,44 +100,44 @@
  },
  "ANF": {
   "added": "2026-11-27",
-  "last_best": 85.0,
+  "last_best": 86.0,
   "name": "Abercrombie & Fitch Company",
   "sources": [
    "yahoo:undervalued_growth_stocks"
   ],
   "strikes": 0,
-  "why": "short-term score 85: strong recent price rise, trading above its 50-day trend, strong 3-month price rise"
+  "why": "short-term score 86: strong recent price rise, trading above its 50-day trend, strong 3-month price rise"
  },
  "ASX": {
   "added": "2026-12-04",
-  "last_best": 72.0,
+  "last_best": 73.0,
   "name": "ASE Technology Holding Co., Ltd",
   "sources": [
    "yahoo:growth_technology_stocks"
   ],
   "strikes": 0,
-  "why": "medium-term score 72: strong 12-month momentum, analysts expect profits to rise, analyst price targets well above today's price"
+  "why": "medium-term score 73: strong 12-month momentum, analysts expect profits to rise, analyst price targets well above today's price"
  },
  "ATAT": {
   "added": "2026-11-16",
-  "last_best": 83.0,
+  "last_best": 84.0,
   "name": "Atour Lifestyle Holdings Limite",
   "sources": [
    "Dataroma: recently bought by a well-known 'superinvestor' fund",
    "yahoo:hidden_growers"
   ],
   "strikes": 0,
-  "why": "short-term score 83: near its 52-week high, strong recent price rise, trading above its 50-day trend"
+  "why": "short-term score 84: near its 52-week high, strong recent price rise, trading above its 50-day trend"
  },
  "CRDO": {
   "added": "2026-11-13",
-  "last_best": 76.0,
+  "last_best": 75.0,
   "name": "Credo Technology Group Holding ",
   "sources": [
    "yahoo:growth_technology_stocks"
   ],
   "strikes": 0,
-  "why": "long-term score 76: low debt, strong 3-year track record, sales growing fast"
+  "why": "long-term score 75: low debt, strong 3-year track record, sales growing fast"
  },
  "CSCO": {
   "added": "2026-12-04",
@@ -173,25 +173,25 @@
  },
  "EMBC": {
   "added": "2026-11-27",
-  "last_best": 80.0,
+  "last_best": 81.0,
   "name": "Embecta Corp.",
   "sources": [
    "yahoo:aggressive_small_caps",
    "yahoo:undervalued_growth_stocks"
   ],
   "strikes": 0,
-  "why": "short-term score 80: strong 3-month price rise, strong recent price rise, trading above its 50-day trend"
+  "why": "short-term score 81: strong 3-month price rise, strong recent price rise, trading above its 50-day trend"
  },
  "EQH": {
   "added": "2026-11-13",
-  "last_best": 68.0,
+  "last_best": 70.0,
   "name": "Equitable Holdings, Inc.",
   "sources": [
    "Dataroma: recently bought by a well-known 'superinvestor' fund",
    "yahoo:undervalued_large_caps"
   ],
   "strikes": 0,
-  "why": "medium-term score 68: sales growing fast, analysts expect profits to rise, strong 6-month momentum"
+  "why": "medium-term score 70: sales growing fast, analysts expect profits to rise, strong 6-month momentum"
  },
  "FRO": {
   "added": "2026-11-23",
@@ -206,13 +206,13 @@
  },
  "HPE": {
   "added": "2026-11-13",
-  "last_best": 72.0,
+  "last_best": 74.0,
   "name": "Hewlett Packard Enterprise Comp",
   "sources": [
    "yahoo:growth_technology_stocks"
   ],
   "strikes": 0,
-  "why": "medium-term score 72: profits growing fast, strong 12-month momentum, analysts expect profits to rise"
+  "why": "medium-term score 74: profits growing fast, strong 12-month momentum, analysts expect profits to rise"
  },
  "IRWD": {
   "added": "2026-12-02",
@@ -227,13 +227,13 @@
  },
  "KSS": {
   "added": "2026-11-26",
-  "last_best": 61.0,
+  "last_best": 60.0,
   "name": "Kohl's Corporation",
   "sources": [
    "yahoo:undervalued_growth_stocks"
   ],
   "strikes": 0,
-  "why": "short-term score 61: strong 3-month price rise, trading above its 50-day trend, near its 52-week high"
+  "why": "short-term score 60: strong 3-month price rise, trading above its 50-day trend, near its 52-week high"
  },
  "LQDA": {
   "added": "2026-11-27",
@@ -248,13 +248,13 @@
  },
  "LSCC": {
   "added": "2026-12-02",
-  "last_best": 93.0,
+  "last_best": 94.0,
   "name": "Lattice Semiconductor Corporati",
   "sources": [
    "yahoo:growth_technology_stocks"
   ],
   "strikes": 0,
-  "why": "short-term score 93: rising trading volume, trading above its 50-day trend, strong recent price rise"
+  "why": "short-term score 94: rising trading volume, trading above its 50-day trend, strong recent price rise"
  },
  "MU": {
   "added": "2026-11-13",
@@ -282,45 +282,45 @@
  },
  "NAVN": {
   "added": "2026-12-10",
-  "last_best": 94.0,
+  "last_best": 95.0,
   "name": "Navan, Inc.",
   "sources": [
    "Mentioned in Motley Fool articles",
    "yahoo:hidden_growers"
   ],
   "strikes": 0,
-  "why": "short-term score 94: strong recent price rise, strong 3-month price rise, trading above its 50-day trend"
+  "why": "short-term score 95: strong recent price rise, trading above its 50-day trend, strong 3-month price rise"
  },
  "P": {
   "added": "2026-11-19",
-  "last_best": 76.0,
+  "last_best": 78.0,
   "name": "Everpure, Inc.",
   "sources": [
    "yahoo:growth_technology_stocks"
   ],
   "strikes": 0,
-  "why": "medium-term score 76: analysts expect profits to rise, strong 6-month momentum, above its long-term trend"
+  "why": "medium-term score 78: analysts expect profits to rise, strong 6-month momentum, above its long-term trend"
  },
  "PENG": {
   "added": "2026-11-13",
-  "last_best": 71.0,
+  "last_best": 72.0,
   "name": "Penguin Solutions, Inc.",
   "sources": [
    "yahoo:growth_technology_stocks"
   ],
   "strikes": 0,
-  "why": "medium-term score 71: profits growing fast, strong 12-month momentum, analyst price targets well above today's price"
+  "why": "medium-term score 72: profits growing fast, strong 12-month momentum, analyst price targets well above today's price"
  },
  "PR": {
   "added": "2026-11-13",
-  "last_best": 72.0,
+  "last_best": 73.0,
   "name": "Permian Resources Corporation",
   "sources": [
    "yahoo:undervalued_growth_stocks",
    "yahoo:undervalued_large_caps"
   ],
   "strikes": 0,
-  "why": "medium-term score 72: profits growing fast, strong 12-month momentum, sales growing fast"
+  "why": "medium-term score 73: profits growing fast, strong 12-month momentum, sales growing fast"
  },
  "PTLO": {
   "added": "2026-11-25",
@@ -407,7 +407,7 @@
    "Mentioned in Motley Fool articles"
   ],
   "strikes": 0,
-  "why": "short-term score 68: near its 52-week high, trading above its 50-day trend, strong recent price rise"
+  "why": "short-term score 68: near its 52-week high, strong recent price rise, trading above its 50-day trend"
  },
  "ULCC": {
   "added": "2026-11-13",
