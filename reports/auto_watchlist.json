@@ -12,14 +12,14 @@
  },
  "0265.KL": {
   "added": "2026-12-14",
-  "last_best": 70.0,
+  "last_best": 72.0,
   "name": "INFOM",
   "sources": [
    "yahoo:my_growth",
    "yahoo:my_momentum"
   ],
   "strikes": 0,
-  "why": "short-term score 70: near its 52-week high, strong 3-month price rise, strong recent price rise"
+  "why": "short-term score 72: near its 52-week high, strong 3-month price rise, strong recent price rise"
  },
  "0339.KL": {
   "added": "2026-11-20",
@@ -170,7 +170,7 @@
    "Mentioned in Motley Fool articles"
   ],
   "strikes": 0,
-  "why": "short-term score 84: near its 52-week high, strong recent price rise, trading above its 50-day trend"
+  "why": "short-term score 84: near its 52-week high, trading above its 50-day trend, strong recent price rise"
  },
  "DRH": {
   "added": "2026-11-13",
@@ -336,14 +336,14 @@
  },
  "REGN": {
   "added": "2026-12-02",
-  "last_best": 86.0,
+  "last_best": 85.0,
   "name": "Regeneron Pharmaceuticals, Inc.",
   "sources": [
    "Dataroma: recently bought by a well-known 'superinvestor' fund",
    "Mentioned in Motley Fool articles"
   ],
   "strikes": 0,
-  "why": "short-term score 86: near its 52-week high, trading above its 50-day trend, strong 3-month price rise"
+  "why": "short-term score 85: near its 52-week high, trading above its 50-day trend, strong 3-month price rise"
  },
  "RELY": {
   "added": "2026-12-07",
