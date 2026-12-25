@@ -67,14 +67,14 @@
  },
  "AFRM": {
   "added": "2026-12-17",
-  "last_best": 70.0,
+  "last_best": 71.0,
   "name": "Affirm Holdings, Inc.",
   "sources": [
    "yahoo:undervalued_growth_stocks",
    "yahoo:undervalued_large_caps"
   ],
   "strikes": 0,
-  "why": "short-term score 70: strong recent price rise, momentum turning up, trading above its 50-day trend"
+  "why": "short-term score 71: strong recent price rise, momentum turning up, trading above its 50-day trend"
  },
  "ALAB": {
   "added": "2026-12-04",
@@ -137,7 +137,7 @@
    "Mentioned in Motley Fool articles"
   ],
   "strikes": 0,
-  "why": "short-term score 80: strong recent price rise, near its 52-week high, rising trading volume"
+  "why": "short-term score 80: near its 52-week high, strong recent price rise, rising trading volume"
  },
  "DIS": {
   "added": "2026-11-20",
@@ -169,7 +169,7 @@
    "yahoo:growth_technology_stocks"
   ],
   "strikes": 0,
-  "why": "medium-term score 76: profits growing fast, strong 12-month momentum, sales growing fast"
+  "why": "medium-term score 76: profits growing fast, strong 12-month momentum, analysts expect profits to rise"
  },
  "IRWD": {
   "added": "2026-12-02",
@@ -215,14 +215,14 @@
  },
  "LQDA": {
   "added": "2026-11-27",
-  "last_best": 88.0,
+  "last_best": 89.0,
   "name": "Liquidia Corporation",
   "sources": [
    "Mentioned in Motley Fool articles",
    "yahoo:hidden_growers"
   ],
   "strikes": 0,
-  "why": "long-term score 88: high profit margins, sales growing fast, strong 3-year track record"
+  "why": "long-term score 89: high profit margins, sales growing fast, strong 3-year track record"
  },
  "LSCC": {
   "added": "2026-12-02",
@@ -292,14 +292,14 @@
  },
  "OKTA": {
   "added": "2026-12-24",
-  "last_best": 79.0,
+  "last_best": 78.0,
   "name": "Okta, Inc.",
   "sources": [
    "Dataroma: recently bought by a well-known 'superinvestor' fund",
    "Mentioned in Motley Fool articles"
   ],
   "strikes": 0,
-  "why": "short-term score 79: near its 52-week high, trading above its 50-day trend, strong 3-month price rise"
+  "why": "short-term score 78: near its 52-week high, trading above its 50-day trend, strong 3-month price rise"
  },
  "OOMA": {
   "added": "2026-12-24",
@@ -355,13 +355,13 @@
  },
  "RELY": {
   "added": "2026-12-07",
-  "last_best": 88.0,
+  "last_best": 87.0,
   "name": "Remitly Global, Inc.",
   "sources": [
    "yahoo:undervalued_growth_stocks"
   ],
   "strikes": 0,
-  "why": "short-term score 88: rising trading volume, near its 52-week high, strong 3-month price rise"
+  "why": "short-term score 87: rising trading volume, near its 52-week high, strong 3-month price rise"
  },
  "RYTM": {
   "added": "2026-12-19",
@@ -394,7 +394,7 @@
    "Mentioned in Motley Fool articles"
   ],
   "strikes": 0,
-  "why": "medium-term score 71: strong 6-month momentum, above its long-term trend, strong 12-month momentum"
+  "why": "medium-term score 71: above its long-term trend, strong 12-month momentum, strong 6-month momentum"
  },
  "SNDK": {
   "added": "2026-11-16",
