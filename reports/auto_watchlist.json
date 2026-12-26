@@ -67,14 +67,14 @@
  },
  "AFRM": {
   "added": "2026-12-17",
-  "last_best": 71.0,
+  "last_best": 70.0,
   "name": "Affirm Holdings, Inc.",
   "sources": [
    "yahoo:undervalued_growth_stocks",
    "yahoo:undervalued_large_caps"
   ],
   "strikes": 0,
-  "why": "short-term score 71: strong recent price rise, momentum turning up, trading above its 50-day trend"
+  "why": "short-term score 70: strong recent price rise, momentum turning up, trading above its 50-day trend"
  },
  "ALAB": {
   "added": "2026-12-04",
@@ -99,24 +99,24 @@
  },
  "ASX": {
   "added": "2026-12-04",
-  "last_best": 67.0,
+  "last_best": 65.0,
   "name": "ASE Technology Holding Co., Ltd",
   "sources": [
    "yahoo:growth_technology_stocks"
   ],
   "strikes": 0,
-  "why": "medium-term score 67: strong 12-month momentum, analyst price targets well above today's price, analysts expect profits to rise"
+  "why": "medium-term score 65: strong 12-month momentum, analyst price targets well above today's price, analysts expect profits to rise"
  },
  "CMBT": {
   "added": "2026-12-14",
-  "last_best": 80.0,
+  "last_best": 79.0,
   "name": "CMB.TECH NV",
   "sources": [
    "Mentioned in Motley Fool articles",
    "yahoo:hidden_growers"
   ],
   "strikes": 0,
-  "why": "short-term score 80: near its 52-week high, trading above its 50-day trend, strong 3-month price rise"
+  "why": "short-term score 79: near its 52-week high, trading above its 50-day trend, strong 3-month price rise"
  },
  "CRDO": {
   "added": "2026-11-13",
@@ -137,18 +137,18 @@
    "Mentioned in Motley Fool articles"
   ],
   "strikes": 0,
-  "why": "short-term score 80: near its 52-week high, strong recent price rise, rising trading volume"
+  "why": "short-term score 80: strong recent price rise, near its 52-week high, rising trading volume"
  },
  "DIS": {
   "added": "2026-11-20",
-  "last_best": 71.0,
+  "last_best": 72.0,
   "name": "Walt Disney Company (The)",
   "sources": [
    "Dataroma: recently bought by a well-known 'superinvestor' fund",
    "Mentioned in Motley Fool articles"
   ],
   "strikes": 0,
-  "why": "short-term score 71: near its 52-week high, strong 3-month price rise, trading above its 50-day trend"
+  "why": "short-term score 72: near its 52-week high, strong 3-month price rise, trading above its 50-day trend"
  },
  "FRO": {
   "added": "2026-11-23",
@@ -169,28 +169,28 @@
    "yahoo:growth_technology_stocks"
   ],
   "strikes": 0,
-  "why": "medium-term score 76: profits growing fast, strong 12-month momentum, analysts expect profits to rise"
+  "why": "medium-term score 76: profits growing fast, strong 12-month momentum, sales growing fast"
  },
  "IRWD": {
   "added": "2026-12-02",
-  "last_best": 78.0,
+  "last_best": 77.0,
   "name": "Ironwood Pharmaceuticals, Inc.",
   "sources": [
    "yahoo:aggressive_small_caps",
    "yahoo:undervalued_growth_stocks"
   ],
   "strikes": 0,
-  "why": "short-term score 78: trading above its 50-day trend, strong 3-month price rise, near its 52-week high"
+  "why": "short-term score 77: trading above its 50-day trend, strong 3-month price rise, near its 52-week high"
  },
  "JBL": {
   "added": "2026-12-16",
-  "last_best": 80.0,
+  "last_best": 81.0,
   "name": "Jabil Inc.",
   "sources": [
    "yahoo:growth_technology_stocks"
   ],
   "strikes": 0,
-  "why": "short-term score 80: momentum turning up, rising trading volume, strong recent price rise"
+  "why": "short-term score 81: rising trading volume, momentum turning up, strong recent price rise"
  },
  "KMX": {
   "added": "2026-12-17",
@@ -215,14 +215,14 @@
  },
  "LQDA": {
   "added": "2026-11-27",
-  "last_best": 89.0,
+  "last_best": 88.0,
   "name": "Liquidia Corporation",
   "sources": [
    "Mentioned in Motley Fool articles",
    "yahoo:hidden_growers"
   ],
   "strikes": 0,
-  "why": "long-term score 89: high profit margins, sales growing fast, strong 3-year track record"
+  "why": "long-term score 88: high profit margins, sales growing fast, strong 3-year track record"
  },
  "LSCC": {
   "added": "2026-12-02",
@@ -420,13 +420,13 @@
  },
  "VST": {
   "added": "2026-12-22",
-  "last_best": 74.0,
+  "last_best": 73.0,
   "name": "Vistra Corp.",
   "sources": [
    "yahoo:undervalued_growth_stocks",
    "yahoo:undervalued_large_caps"
   ],
   "strikes": 0,
-  "why": "short-term score 74: strong recent price rise, momentum turning up, trading above its 50-day trend"
+  "why": "short-term score 73: strong recent price rise, trading above its 50-day trend, momentum turning up"
  }
 }
