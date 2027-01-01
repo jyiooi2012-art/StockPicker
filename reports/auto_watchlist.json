@@ -45,14 +45,14 @@
  },
  "4324.KL": {
   "added": "2026-12-31",
-  "last_best": 82.0,
+  "last_best": 81.0,
   "name": "HENGYUAN",
   "sources": [
    "yahoo:my_growth",
    "yahoo:my_momentum"
   ],
   "strikes": 0,
-  "why": "medium-term score 82: strong 6-month momentum, strong 12-month momentum, profits growing fast"
+  "why": "medium-term score 81: strong 6-month momentum, strong 12-month momentum, profits growing fast"
  },
  "5012.KL": {
   "added": "2026-12-31",
@@ -89,14 +89,14 @@
  },
  "CMBT": {
   "added": "2026-12-14",
-  "last_best": 84.0,
+  "last_best": 83.0,
   "name": "CMB.TECH NV",
   "sources": [
    "Mentioned in Motley Fool articles",
    "yahoo:hidden_growers"
   ],
   "strikes": 0,
-  "why": "short-term score 84: near its 52-week high, strong recent price rise, trading above its 50-day trend"
+  "why": "short-term score 83: near its 52-week high, strong recent price rise, trading above its 50-day trend"
  },
  "CRDO": {
   "added": "2026-11-13",
@@ -154,14 +154,14 @@
  },
  "HBM": {
   "added": "2027-01-01",
-  "last_best": 70.0,
+  "last_best": 69.0,
   "name": "Hudbay Minerals Inc.",
   "sources": [
    "yahoo:hidden_growers",
    "yahoo:undervalued_growth_stocks"
   ],
   "strikes": 0,
-  "why": "long-term score 70: sales growing fast, price reasonable for its growth, strong 3-year track record"
+  "why": "long-term score 69: sales growing fast, price reasonable for its growth, strong 3-year track record"
  },
  "HPE": {
   "added": "2026-11-13",
@@ -175,14 +175,14 @@
  },
  "IRWD": {
   "added": "2026-12-02",
-  "last_best": 79.0,
+  "last_best": 78.0,
   "name": "Ironwood Pharmaceuticals, Inc.",
   "sources": [
    "yahoo:aggressive_small_caps",
    "yahoo:undervalued_growth_stocks"
   ],
   "strikes": 0,
-  "why": "short-term score 79: strong 3-month price rise, trading above its 50-day trend, rising trading volume"
+  "why": "short-term score 78: strong 3-month price rise, trading above its 50-day trend, rising trading volume"
  },
  "JBL": {
   "added": "2026-12-16",
