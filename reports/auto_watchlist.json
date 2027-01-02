@@ -1,14 +1,14 @@
 {
  "0099.KL": {
   "added": "2026-11-13",
-  "last_best": 75.0,
+  "last_best": 74.0,
   "name": "SCICOM",
   "sources": [
    "yahoo:my_growth",
    "yahoo:my_momentum"
   ],
   "strikes": 0,
-  "why": "long-term score 75: price reasonable for its growth, still small, so room to grow, insiders own a big stake"
+  "why": "long-term score 74: price reasonable for its growth, still small, so room to grow, insiders own a big stake"
  },
  "0265.KL": {
   "added": "2026-12-23",
@@ -41,7 +41,7 @@
    "yahoo:my_momentum"
   ],
   "strikes": 0,
-  "why": "long-term score 79: still small, so room to grow, insiders own a big stake, low debt"
+  "why": "long-term score 79: still small, so room to grow, insiders own a big stake, price reasonable for its growth"
  },
  "4324.KL": {
   "added": "2026-12-31",
@@ -74,7 +74,7 @@
    "yahoo:my_momentum"
   ],
   "strikes": 0,
-  "why": "long-term score 75: generates real cash, still small, so room to grow, sales growing fast"
+  "why": "long-term score 75: generates real cash, still small, so room to grow, price reasonable for its growth"
  },
  "ALAB": {
   "added": "2026-12-31",
@@ -89,14 +89,14 @@
  },
  "CMBT": {
   "added": "2026-12-14",
-  "last_best": 83.0,
+  "last_best": 84.0,
   "name": "CMB.TECH NV",
   "sources": [
    "Mentioned in Motley Fool articles",
    "yahoo:hidden_growers"
   ],
   "strikes": 0,
-  "why": "short-term score 83: near its 52-week high, strong recent price rise, trading above its 50-day trend"
+  "why": "short-term score 84: near its 52-week high, strong recent price rise, trading above its 50-day trend"
  },
  "CRDO": {
   "added": "2026-11-13",
@@ -228,14 +228,14 @@
  },
  "MP": {
   "added": "2026-12-28",
-  "last_best": 76.0,
+  "last_best": 77.0,
   "name": "MP Materials Corp.",
   "sources": [
    "OpenInsider: several insiders buying their own shares",
    "yahoo:hidden_growers"
   ],
   "strikes": 0,
-  "why": "short-term score 76: rising trading volume, momentum turning up, trading above its 50-day trend"
+  "why": "short-term score 77: rising trading volume, momentum turning up, trading above its 50-day trend"
  },
  "MSI": {
   "added": "2027-01-01",
